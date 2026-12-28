@@ -145,7 +145,7 @@ jobs:
               timestampUrl = 'http://timestamp.digicert.com'
           } } } | ConvertTo-Json -Depth 4 | Set-Content -Path $config -Encoding utf8
           "TAURI_EXTRA_ARGS=--config $config" >> $env:GITHUB_ENV
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # action-v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # action-v1.0.1
         env:
           GITHUB_TOKEN: ${{ github.token }}
         with:
